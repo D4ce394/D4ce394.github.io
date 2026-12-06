@@ -46,7 +46,10 @@ export const profileId = {
       part: 'backend FastAPI selama magang di HUMIC (model PyTorch lewat REST, penyimpanan R2, Docker, ekspor laporan).',
       note: 'Hak cipta terdaftar (DJKI) No. 001456509',
     },
-    iot: { desc: 'YOLO menghitung ayam dari CCTV/video dan mengirim hitungan real-time ke Firebase, dengan frontend Svelte.' },
+    iot: {
+      desc: 'YOLO menghitung ayam dari CCTV/video dan mengirim hitungan real-time ke Firebase, dengan frontend Svelte.',
+      part: 'semuanya kecuali melabeli (memberi kotak) data: melatih model YOLO, mengirim hitungan real-time ke Firebase, dan membangun dashboard Svelte.',
+    },
     feast: {
       kind: 'Full-stack · POS F&B',
       desc: 'POS F&B multi-tenant (web + mobile) dengan model Brand–Outlet, RBAC per brand, dan pembayaran QRIS/tunai.',

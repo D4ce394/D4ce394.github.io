@@ -93,6 +93,7 @@ export const profile = {
       name: 'IoT Poultry Counter',
       date: 'Apr – Jun 2026',
       desc: 'YOLO counts chickens from CCTV/video and sends real-time counts to Firebase, with a Svelte frontend.',
+      part: 'everything except labeling the data: trained the YOLO model, sent the real-time counts to Firebase and built the Svelte dashboard.',
       chips: ['YOLO', 'Firebase', 'Svelte'],
     },
     {
