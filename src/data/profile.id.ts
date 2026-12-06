@@ -6,9 +6,9 @@ const byKey = <T extends { cover: string }>(list: T[], patch: Record<string, Par
 
 export const profileId = {
   ...profile,
-  roles: ['backend developer', 'full-stack developer', 'data analyst', 'AI engineer'],
+  roles: ['backend developer', 'AI engineer'],
   heroText: 'Mahasiswa Informatika tingkat akhir di Telkom University, tinggal di Bandung. Saya membangun backend Python dengan Django REST Framework dan FastAPI, men-deploy-nya dengan Docker, dan menyajikan model ML lewat API yang rapi.',
-  fun: ['Game FPS', 'Seri <em>Persona</em>', 'Film Marvel', 'Anime', '<em>API</em> yang rapi', 'Semua di-Docker-in', 'Baca error log'],
+  fun: ['Game FPS', 'Seri <em>Persona</em>', 'Film Marvel', 'Anime'],
 
   about: {
     ...profile.about,

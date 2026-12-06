@@ -11,7 +11,12 @@ Design from Open Design (current: `design/open-design-v3-playful.html`; earlier 
 ## Project images
 Drop an image in `public/projects/` named after the project key and rebuild:
 `mammoguard`, `iot`, `feast`, `sajiin`, `satelit` + `.webp`/`.jpg`/`.jpeg`/`.png` (4:3, e.g. 1200x900, fits best).
-A project without an image keeps its drawn illustration. Satelit is private client work: no real screenshots.
+A project without an image keeps its drawn illustration. Satelit is private client work: only the login page, with the client name cropped out.
+
+## CV
+`public/cv/Dandi-Septian-Yusniawan-CV.pdf` is printed from `Documents/cv/CV-Dandi_Septian_Yusniawan_Portfolio.html`
+(public version: no phone number, no client name). Print it again with Edge after editing:
+`msedge --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> <file:///...html>`
 
 ## Gallery
 Photos are `src/assets/gallery/1.jpg`, `2.jpg`, … To add one, add the next number and its caption to both `gallery.captions` lists in `src/data/ui.ts`.

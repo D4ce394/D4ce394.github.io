@@ -6,13 +6,13 @@ export const profile = {
   mark: 'D4CE',
   nick: 'D4ce',
   heroText: 'Final-year Informatics student at Telkom University, based in Bandung. I build Python backends with Django REST Framework and FastAPI, ship them with Docker, and serve ML models behind clean APIs.',
-  role: 'Backend Developer',
+  role: 'Backend & AI Engineer',
   stack: 'Python, Django REST, FastAPI',
   heroLine: 'Final-year Informatics student at Telkom University, based in Bandung. Open to backend, full-stack, data analyst and AI engineer roles.',
   // the hero cycles through these: "I'm <role>"
-  roles: ['a backend developer', 'a full-stack developer', 'a data analyst', 'an AI engineer'],
+  roles: ['a backend developer', 'an AI engineer'],
   // draggable stickers in the "Off duty" board; <em> renders in the serif italic
-  fun: ['FPS games', 'Persona <em>series</em>', 'Marvel movies', 'Anime', 'Clean <em>APIs</em>', 'Docker everything', 'Reading error logs'],
+  fun: ['FPS games', 'Persona <em>series</em>', 'Marvel movies', 'Anime'],
   email: 'dsyusniawan@gmail.com',
   github: { url: 'https://github.com/D4ce394', label: 'github.com/D4ce394' },
   linkedin: { url: 'https://www.linkedin.com/in/dandisy', label: 'linkedin.com/in/dandisy' },
@@ -68,7 +68,7 @@ export const profile = {
       name: 'Satelit',
       date: 'Oct 2026 – Present',
       desc: 'HR admin system architecture for 200+ users.',
-      // private client work: stack only, no screenshots, no repo link
+      // private client work: no repo link; the only screenshot is the login page with the client name cropped out
       status: 'Client project, in progress',
       chips: ['Django REST Framework', 'React', 'PostgreSQL', 'Redis', 'Garage (S3)', 'Nginx', 'Docker + GitHub Actions'],
     },

@@ -223,6 +223,15 @@
     if (target) target.focus();
   });
 
+  /* --- Satelit architecture: hover, tap or focus a box to read about it --- */
+  const archNodes = $$('.arch-node');
+  const archInfo = $$('#arch-info [data-node]');
+  const showNode = btn => {
+    archNodes.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    archInfo.forEach(p => { p.hidden = p.dataset.node !== btn.dataset.node; });
+  };
+  archNodes.forEach(b => ['click', 'focus', 'pointerenter'].forEach(ev => b.addEventListener(ev, () => showNode(b))));
+
   /* --- gallery lightbox --- */
   const lb = $('#lightbox');
   document.addEventListener('click', e => {

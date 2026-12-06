@@ -6,8 +6,8 @@ interface Props { lang: 'en' | 'id'; alt: string }
 const { lang, alt } = Astro.props;
 const title = `${profile.fullName} · ${profile.role}`;
 const description = lang === 'id'
-  ? `${profile.fullName}, backend developer dari Bandung dengan Python, Django REST Framework, FastAPI, dan Docker. Terbuka untuk posisi backend, full-stack, data analyst, dan AI engineer.`
-  : `${profile.fullName}, backend developer from Bandung working with Python, Django REST Framework, FastAPI and Docker. Open to backend, full-stack, data analyst and AI engineer roles.`;
+  ? `${profile.fullName}, backend & AI engineer dari Bandung dengan Python, Django REST Framework, FastAPI, dan Docker. Terbuka untuk posisi backend, full-stack, data analyst, dan AI engineer.`
+  : `${profile.fullName}, backend & AI engineer from Bandung working with Python, Django REST Framework, FastAPI and Docker. Open to backend, full-stack, data analyst and AI engineer roles.`;
 ---
 <!doctype html>
 <html lang={lang}>

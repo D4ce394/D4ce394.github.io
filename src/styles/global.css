@@ -676,3 +676,30 @@ section { scroll-margin-top: 72px; }
 .intro:not(.intro-done) body { overflow: hidden; }
 /* hero letters fall right after the curtain lifts */
 .intro .ch { animation-delay: calc(1.8s + var(--i, 0) * 40ms); }
+
+/* Satelit architecture diagram (end of Work) */
+.arch { margin-top: var(--s-7); padding: clamp(20px, 4vw, 48px); border-radius: var(--radius); background: var(--surface); }
+.arch-title { font-family: var(--font-display); font-size: clamp(30px, 4vw, 48px); font-weight: 800; letter-spacing: -.03em; line-height: 1.05; margin-top: var(--s-1); }
+.arch-title em { font-family: var(--font-serif); font-weight: 400; color: var(--tomato-ink); }
+.arch-body { display: grid; gap: var(--s-4); margin-top: var(--s-5); }
+@media (min-width: 900px) { .arch-body { grid-template-columns: 7fr 5fr; align-items: start; } }
+.arch-flow { display: grid; justify-items: center; }
+.arch-tier { display: grid; gap: var(--s-1); width: 100%; max-width: 280px; }
+.arch-tier--many { max-width: none; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 560px) { .arch-tier--many { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.arch-link { width: 2px; height: 28px; background: repeating-linear-gradient(var(--tomato) 0 5px, transparent 5px 9px); }
+.arch-node {
+  display: grid; gap: 2px; justify-items: center; text-align: center; width: 100%; min-height: 64px; padding: 10px 12px;
+  border: 2px solid var(--line); border-radius: var(--radius-sm); background: #fff; color: var(--fg); cursor: pointer;
+  transition: border-color var(--t-fast) var(--ease-out), background-color var(--t-fast) var(--ease-out), transform var(--t-mid) var(--ease-spring);
+}
+.arch-node b { font-family: var(--font-display); font-size: 18px; letter-spacing: -.01em; }
+.arch-node small { color: var(--muted); font-size: 14px; }
+.arch-node[aria-pressed="true"] { border-color: var(--espresso); background: var(--butter); transform: translateY(-3px); }
+@media (hover: hover) { .arch-node:hover { border-color: var(--espresso); } }
+.arch-side { display: grid; gap: var(--s-2); }
+.arch-node--ci { border-style: dashed; }
+.arch-info { min-height: 180px; padding: var(--s-3); border-radius: var(--radius-sm); background: #fff; border: 1px solid var(--line); }
+.arch-info .arch-tech { color: var(--tomato-ink); font-weight: 700; font-size: var(--fs-small); }
+.arch-info h4 { font-family: var(--font-display); font-size: var(--fs-h3); font-weight: 700; letter-spacing: -.02em; margin-top: 4px; }
+.arch-info p:last-child { color: var(--muted); margin-top: var(--s-1); }
