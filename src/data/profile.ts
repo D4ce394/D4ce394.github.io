@@ -41,7 +41,7 @@ export const profile = {
       role: 'Freelance Backend Developer',
       org: 'Satelit HR Administration System (client project)',
       desc: 'Backend for an HR admin system targeting 200+ users; designed the architecture end to end.',
-      chips: ['Django REST Framework', 'React', 'PostgreSQL', 'Redis + Celery', 'Nginx', 'Docker + GitHub Actions'],
+      chips: ['Django REST Framework', 'React', 'PostgreSQL', 'Redis', 'Garage (S3)', 'Nginx', 'Docker + GitHub Actions'],
     },
     {
       date: 'Sep 2026 – Present',
@@ -70,7 +70,7 @@ export const profile = {
       desc: 'HR admin system architecture for 200+ users.',
       // private client work: stack only, no screenshots, no repo link
       status: 'Client project, in progress',
-      chips: ['Django REST Framework', 'React', 'PostgreSQL', 'Redis + Celery', 'Nginx', 'Docker + GitHub Actions'],
+      chips: ['Django REST Framework', 'React', 'PostgreSQL', 'Redis', 'Garage (S3)', 'Nginx', 'Docker + GitHub Actions'],
     },
     {
       cover: 'mammoguard',
