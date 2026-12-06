@@ -59,8 +59,7 @@ export const profileId = {
     ...profile.research,
     status: 'Diterima',
     kind: 'Paper konferensi',
-    desc: 'Membandingkan Grad-CAM, SHAP, dan LIME pada klasifikasi MRI tumor otak empat kelas dengan EfficientNet-B0, dievaluasi dengan Quantus terhadap baseline acak dan detektor tepi.',
-    detail: 'Mengaudit dataset dari duplikat hasil cermin dan rotasi sebelum memercayai model (7.200 → 2.763 citra). Macro-F1 0,859 ± 0,006 dari 3 seed.',
+    desc: 'Membandingkan tiga metode explainable AI (Grad-CAM, SHAP, LIME) untuk menjelaskan klasifikasi MRI tumor otak dengan EfficientNet.',
   },
 
   skills: profile.skills.map((g) => ({

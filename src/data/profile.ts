@@ -124,9 +124,7 @@ export const profile = {
     status: 'Accepted',
     kind: 'Conference paper',
     title: 'Comparative Analysis of Explainable AI Methods for Multiclass Classification of Brain Tumors in MRI Images Using EfficientNet Model',
-    desc: 'Compares Grad-CAM, SHAP and LIME on four-class brain tumor MRI classification with EfficientNet-B0, evaluated with Quantus against random and edge-detector baselines.',
-    detail: 'Audited the dataset for mirrored and rotated duplicates before trusting the model (7,200 → 2,763 images). Macro-F1 0.859 ± 0.006 over 3 seeds.',
-    chips: ['TensorFlow / Keras', 'EfficientNet-B0', 'Grad-CAM', 'SHAP', 'LIME', 'Quantus'],
+    desc: 'Compares three explainable-AI methods (Grad-CAM, SHAP, LIME) for explaining brain tumor MRI classification with EfficientNet.',
   },
 
   skills: [

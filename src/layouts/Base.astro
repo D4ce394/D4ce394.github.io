@@ -24,7 +24,17 @@ const description = lang === 'id'
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<script is:inline>document.documentElement.classList.add('js');</script>
+<script is:inline>(() => {
+  const d = document.documentElement;
+  d.classList.add('js');
+  // welcome animation: once per browser session, never with reduced motion
+  try {
+    if (!sessionStorage.getItem('d4ce-welcome') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      d.classList.add('intro');
+      sessionStorage.setItem('d4ce-welcome', '1');
+    }
+  } catch {}
+})();</script>
 </head>
 <body>
 <slot />

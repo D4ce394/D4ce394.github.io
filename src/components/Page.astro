@@ -43,6 +43,11 @@ const gallery = await Promise.all(t.gallery.captions.map(async (caption, i) => {
 <a class="skip" href="#work">{t.skip}</a>
 <div class="progress" aria-hidden="true"></div>
 <div class="cursor" aria-hidden="true"><span></span></div>
+<div class="welcome" aria-hidden="true">
+  <img src={mask} width="536" height="620" alt="">
+  <p>{t.welcome}</p>
+  <p class="welcome-nick">{p.nick}<i>.</i></p>
+</div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -60,7 +65,7 @@ const gallery = await Promise.all(t.gallery.captions.map(async (caption, i) => {
 
 <header class="site-header">
   <nav class="wrap nav" aria-label="Main">
-    <a class="logo" href="#top" aria-label={`${p.fullName}, ${t.toTop.toLowerCase()}`}><img src={mask} width="556" height="604" alt="">{p.nick}<i>.</i></a>
+    <a class="logo" href="#top" aria-label={`${p.fullName}, ${t.toTop.toLowerCase()}`}><img src={mask} width="536" height="620" alt="">{p.nick}<i>.</i></a>
     <div class="nav-links" id="nav-links">{nav.map(([href, label]) => <a href={href}>{label}</a>)}</div>
     <div class="nav-end">
       <a class="lang" href={other} hreflang={lang === 'id' ? 'en' : 'id'} aria-label={t.langLabel}>{t.langLink}</a>
@@ -82,7 +87,6 @@ const gallery = await Promise.all(t.gallery.captions.map(async (caption, i) => {
     </div>
 
     <div class="wrap">
-      <p class="status"><span class="dot" aria-hidden="true"></span>{t.status}</p>
       <h1 class="hero-name" id="hero-name" data-split>
         <span class="line">{first} {second}</span>
         <span class="line line--serif">{last}.</span>
@@ -253,8 +257,6 @@ const gallery = await Promise.all(t.gallery.captions.map(async (caption, i) => {
           <p><span class="pill hot">{p.research.status}</span> <span class="pill">{p.research.kind}</span></p>
           <h3 class="research-title" lang="en">{p.research.title}</h3>
           <p>{p.research.desc}</p>
-          <p>{p.research.detail}</p>
-          <ul class="chips">{p.research.chips.map((c) => <li class="chip">{c}</li>)}</ul>
         </div>
       </div>
     </div>

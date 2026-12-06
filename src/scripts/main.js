@@ -123,27 +123,69 @@
     })();
   }
 
-  /* --- project filters (a project can sit in several categories) --- */
+  /* --- project filters (a project can sit in several categories), animated like shuffling cards --- */
   const worksEl = $('#works');
   const filters = $$('.filter');
   const cards = $$('.work', worksEl);
   const countEl = $('#works-count');
-  filters.forEach(btn => btn.addEventListener('click', () => {
-    const f = btn.dataset.filter;
-    filters.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+  let shuffleRun = 0;
+  const apply = f => {
     let n = 0;
     cards.forEach(card => {
       const show = f === 'all' || card.dataset.cat.split(' ').includes(f);
       card.hidden = !show;
-      if (show) {
-        card.classList.add('is-in');
-        card.style.setProperty('--i', n++);
-        card.classList.remove('pop'); void card.offsetWidth; card.classList.add('pop');
-      }
+      if (show) { card.classList.add('is-in'); n++; }
     });
     worksEl.classList.toggle('is-filtered', f !== 'all');
     countEl.textContent = L.count(n, f === 'all');
+  };
+  // offset from a card's centre to the visible middle of the grid, where the deck is stacked
+  const toDeck = () => {
+    const g = worksEl.getBoundingClientRect();
+    const cx = g.left + g.width / 2, cy = (Math.max(g.top, 0) + Math.min(g.bottom, innerHeight)) / 2;
+    return card => { const b = card.getBoundingClientRect(); return [cx - b.left - b.width / 2, cy - b.top - b.height / 2]; };
+  };
+  const tilt = () => Math.round((Math.random() - 0.5) * 24);
+  const stacked = ([x, y], r) => `translate(${x}px, ${y}px) rotate(${r}deg) scale(.8)`;
+  filters.forEach(btn => btn.addEventListener('click', async () => {
+    const f = btn.dataset.filter;
+    filters.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    const run = ++shuffleRun;
+    cards.forEach(c => c.getAnimations().forEach(a => a.cancel()));
+    if (reduce || !worksEl.animate) { apply(f); return; }
+
+    // 1. gather the visible cards into a pile
+    const off = toDeck();
+    await Promise.all(cards.filter(c => !c.hidden).map((c, i) => c.animate(
+      [{ transform: 'none' }, { transform: stacked(off(c), tilt()) }],
+      { duration: 280, delay: i * 30, easing: 'cubic-bezier(.55, 0, 1, .45)', fill: 'forwards' },
+    ).finished.catch(() => {})));
+    if (run !== shuffleRun) return; // a newer click took over
+
+    // 2. swap the cards, 3. deal them from the pile to their places
+    cards.forEach(c => c.getAnimations().forEach(a => a.cancel()));
+    apply(f);
+    const from = toDeck();
+    cards.filter(c => !c.hidden).forEach((c, i) => c.animate(
+      [{ transform: stacked(from(c), tilt()) }, { transform: 'none' }],
+      { duration: 520, delay: i * 70, easing: 'cubic-bezier(.34, 1.56, .64, 1)', fill: 'backwards' },
+    ));
   }));
+
+  /* --- welcome screen: unlock scroll when it ends; a click or key skips it --- */
+  const root = document.documentElement;
+  if (root.classList.contains('intro')) {
+    const welcome = $('.welcome');
+    const skip = () => {
+      if (!root.classList.contains('intro') || root.classList.contains('intro-done')) return;
+      root.classList.remove('intro');
+      // restart the hero letters so they still fall in after a skip
+      $$('.ch').forEach(c => { c.style.animation = 'none'; void c.offsetWidth; c.style.animation = ''; });
+    };
+    welcome.addEventListener('animationend', e => { if (e.target === welcome) root.classList.add('intro-done'); });
+    addEventListener('pointerdown', skip, { once: true });
+    addEventListener('keydown', skip, { once: true });
+  }
 
   /* --- project detail dialog --- */
   const dlg = $('#case');
