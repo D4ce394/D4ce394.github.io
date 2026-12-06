@@ -1,5 +1,5 @@
 // Single source of content. Accuracy rules:
-// (FEAST: full backend, fixed web FE, reworked mobile UI; IoT: all but data labeling; HKI = copyright, no phone number, no Node/Express claim).
+// (FEAST: full backend, fixed web FE, reworked mobile UI; Sajiin: same, web only; IoT: all but data labeling; HKI = copyright, no phone number, no Node/Express claim).
 export const profile = {
   name: ['Dandi', 'Septian', 'Yusniawan'],
   fullName: 'Dandi Septian Yusniawan',
@@ -111,11 +111,11 @@ export const profile = {
       cover: 'sajiin',
       repo: 'https://github.com/Cahyo-Techno-Infinity/Sajiin-POS-Website',
       kind: 'Full-stack · Web POS',
-      cats: ['fullstack'],
+      cats: ['backend', 'fullstack'],
       name: 'Sajiin',
       date: 'Oct – Dec 2025',
       desc: 'Web POS.',
-      part: 'React frontend and Midtrans payment integration on Django REST.',
+      part: 'full-stack, web only: owned the whole Django REST backend including the Midtrans payment integration, and fixed up the React frontend a teammate started.',
       chips: ['React', 'Midtrans', 'Django REST'],
     },
   ] as { cover: string; repo?: string; kind: string; cats: string[]; name: string; date: string; featured?: boolean; desc: string; part?: string; status?: string; note?: string; chips: string[] }[],

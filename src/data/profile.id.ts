@@ -55,7 +55,7 @@ export const profileId = {
       desc: 'POS F&B multi-tenant (web + mobile) dengan model Brand–Outlet, RBAC per brand, dan pembayaran QRIS/tunai.',
       part: 'full-stack: memegang penuh backend, memperbaiki frontend web yang dimulai rekan tim, dan merombak banyak tampilan mobile agar sesuai fitur dan desain yang disepakati.',
     },
-    sajiin: { kind: 'Full-stack · POS web', date: 'Okt – Des 2025', desc: 'POS berbasis web.', part: 'frontend React dan integrasi pembayaran Midtrans di Django REST.' },
+    sajiin: { kind: 'Full-stack · POS web', date: 'Okt – Des 2025', desc: 'POS berbasis web.', part: 'full-stack, khusus web: memegang penuh backend Django REST termasuk integrasi pembayaran Midtrans, dan memperbaiki frontend React yang dimulai rekan tim.' },
   }),
 
   research: {
