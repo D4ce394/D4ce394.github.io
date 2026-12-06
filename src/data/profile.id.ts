@@ -34,7 +34,7 @@ export const profileId = {
     },
     {
       ...profile.experience[2],
-      desc: 'MammoGuard: backend FastAPI yang menyajikan model PyTorch lewat REST; pipeline citra CLAHE + Grad-CAM; alat brush/mask; ekspor laporan tunggal dan massal; penyimpanan Cloudflare R2, deployment Docker.',
+      desc: 'MammoGuard: backend FastAPI dengan 19 endpoint REST yang menyajikan model PyTorch; admin bisa mengunggah dan mengganti model tanpa deploy ulang; pipeline citra CLAHE + Grad-CAM; alat brush/mask; ekspor laporan tunggal dan massal; penyimpanan Cloudflare R2, deployment Docker. Lolos 10 dari 10 skenario uji black-box.',
     },
   ],
 
@@ -43,7 +43,7 @@ export const profileId = {
     mammoguard: {
       kind: 'AI · Aplikasi web',
       desc: 'Aplikasi web analisis mammogram berbasis AI.',
-      part: 'backend FastAPI selama magang di HUMIC (model PyTorch lewat REST, penyimpanan R2, Docker, ekspor laporan).',
+      part: 'backend FastAPI selama magang di HUMIC: 19 endpoint REST, model PyTorch bisa diganti tanpa deploy ulang, penyimpanan R2, Docker, ekspor laporan. Lolos 10 dari 10 skenario uji black-box.',
       note: 'Hak cipta terdaftar (DJKI) No. 001456509',
     },
     iot: {
