@@ -1,5 +1,5 @@
 // Single source of content. Accuracy rules:
-// (FEAST = finalize/implement/test, HKI = copyright, no phone number, no Node/Express claim).
+// (FEAST: full backend, fixed web FE, reworked mobile UI; IoT: all but data labeling; HKI = copyright, no phone number, no Node/Express claim).
 export const profile = {
   name: ['Dandi', 'Septian', 'Yusniawan'],
   fullName: 'Dandi Septian Yusniawan',
@@ -104,7 +104,7 @@ export const profile = {
       name: 'FEAST',
       date: 'Feb – Jun 2026',
       desc: 'Multi-tenant F&B POS (web + mobile) with a Brand–Outlet model, per-brand RBAC, QRIS/cash payments.',
-      part: 'finalized, implemented and tested features.',
+      part: 'full-stack: owned the whole backend, fixed up the web frontend a teammate started, and reworked much of the mobile UI to fit the features and the agreed design.',
       chips: ['Django REST', 'React'],
     },
     {
