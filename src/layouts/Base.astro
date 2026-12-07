@@ -8,6 +8,10 @@ const title = `${profile.fullName} · ${profile.role}`;
 const description = lang === 'id'
   ? `${profile.fullName}, backend & AI engineer dari Bandung dengan Python, Django REST Framework, FastAPI, dan Docker. Terbuka untuk posisi backend, full-stack, data analyst, dan AI engineer.`
   : `${profile.fullName}, backend & AI engineer from Bandung working with Python, Django REST Framework, FastAPI and Docker. Open to backend, full-stack, data analyst and AI engineer roles.`;
+// Google needs absolute URLs for canonical and hreflang
+const self = new URL(Astro.url.pathname, Astro.site).href;
+const other = new URL(alt, Astro.site).href;
+const [en, id] = lang === 'en' ? [self, other] : [other, self];
 ---
 <!doctype html>
 <html lang={lang}>
@@ -19,7 +23,11 @@ const description = lang === 'id'
 <meta property="og:title" content={title}>
 <meta property="og:description" content={description}>
 <meta property="og:type" content="website">
-<link rel="alternate" hreflang={lang === 'id' ? 'en' : 'id'} href={alt}>
+<meta property="og:url" content={self}>
+<link rel="canonical" href={self}>
+<link rel="alternate" hreflang="en" href={en}>
+<link rel="alternate" hreflang="id" href={id}>
+<link rel="alternate" hreflang="x-default" href={en}>
 <link rel="icon" type="image/png" href={`${import.meta.env.BASE_URL}d4ce-mask.png`}>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

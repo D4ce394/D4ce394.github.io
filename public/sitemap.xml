@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- shortcut: hand-written for the two pages; switch to @astrojs/sitemap if pages are added -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://dandisy.dev/</loc></url>
+  <url><loc>https://dandisy.dev/id/</loc></url>
+</urlset>
