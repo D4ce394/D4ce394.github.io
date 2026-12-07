@@ -1,8 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 
-// GitHub Pages: repo named "D4ce394.github.io" needs no base.
-// For any other repo name, set base: '/<repo-name>'.
+// GitHub Pages with the custom domain dandisy.dev (set in repo Settings -> Pages), so no base.
 export default defineConfig({
-  site: 'https://d4ce394.github.io',
+  site: 'https://dandisy.dev',
 });

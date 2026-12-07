@@ -35,8 +35,8 @@ Photos are `src/assets/gallery/1.jpg`, `2.jpg`, … To add one, add the next num
 1. Push this folder to a GitHub repo, branch `main`.
 2. Repo Settings → Pages → Source: **GitHub Actions**.
 3. `.github/workflows/deploy.yml` builds and deploys on every push.
-   - Repo named `D4ce394.github.io` → works as is.
-   - Any other repo name → set `base: '/<repo-name>'` in `astro.config.mjs`.
+   - Custom domain `dandisy.dev` is set in repo Settings → Pages (DNS on Cloudflare: apex A/AAAA to GitHub Pages, `www` CNAME to `d4ce394.github.io`, proxy off).
+   - Without a custom domain, a repo named `D4ce394.github.io` needs no `base`; any other name needs `base: '/<repo-name>'`.
 
 ## Structure
 - `src/layouts/Base.astro` — head, fonts, language alternate link
