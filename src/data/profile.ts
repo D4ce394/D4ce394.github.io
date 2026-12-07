@@ -62,6 +62,17 @@ export const profile = {
   // newest first; `cover` picks the illustration in Cover.astro
   projects: [
     {
+      cover: 'rag',
+      repo: 'https://github.com/D4ce394/rag-docqa',
+      kind: 'AI · LLM / RAG',
+      cats: ['ai', 'backend'],
+      name: 'RAG DocQA',
+      date: 'Dec 2026',
+      desc: 'Ask questions about your PDFs and get answers that cite the file and page. When the documents have no answer, it says so instead of guessing.',
+      part: 'built it end to end: FastAPI service, page-aware chunking, multilingual embeddings, vector search, citation checks, and a retrieval eval (hit@4 1.00, MRR 0.92 on 15 labelled questions). Works with any OpenAI-compatible LLM; Docker and tests included.',
+      chips: ['FastAPI', 'RAG', 'Embeddings', 'LLM', 'Docker'],
+    },
+    {
       cover: 'satelit',
       kind: 'Backend · HR system',
       cats: ['backend'],

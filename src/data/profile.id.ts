@@ -39,6 +39,12 @@ export const profileId = {
   ],
 
   projects: byKey(profile.projects, {
+    rag: {
+      kind: 'AI · LLM / RAG',
+      date: 'Des 2026',
+      desc: 'Tanya jawab dari PDF dengan jawaban yang menyebut file dan halamannya. Kalau dokumennya tidak memuat jawaban, ia bilang tidak ditemukan, bukan mengarang.',
+      part: 'membangun semuanya: layanan FastAPI, chunking per halaman, embedding multibahasa, pencarian vektor, pengecekan sitasi, dan evaluasi retrieval (hit@4 1,00, MRR 0,92 pada 15 pertanyaan berlabel). Bisa dipakai dengan LLM apa pun yang kompatibel OpenAI; ada Docker dan test.',
+    },
     satelit: { kind: 'Backend · Sistem HR', date: 'Okt 2026 – Sekarang', desc: 'Arsitektur sistem administrasi HR untuk 200+ pengguna.', status: 'Proyek klien, sedang berjalan' },
     mammoguard: {
       kind: 'AI · Aplikasi web',
