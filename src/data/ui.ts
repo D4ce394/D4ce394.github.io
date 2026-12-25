@@ -14,7 +14,7 @@ export const ui = {
       nodes: [
         { id: 'client', label: 'Browser', tech: 'React + Vite', text: 'Single-page app for employees and admins, served from the same domain as the API.' },
         { id: 'nginx', label: 'Nginx', tech: 'Reverse proxy', text: 'Terminates TLS, rate-limits requests, serves the frontend and static files, and hands out protected document downloads.' },
-        { id: 'api', label: 'API', tech: 'Django REST Framework', text: 'All business logic, behind Gunicorn. JWT in HttpOnly cookies with CSRF protection, Argon2 password hashing, login lockout, and mandatory 2FA for admins.' },
+        { id: 'api', label: 'API', tech: 'Django REST Framework', text: 'All business logic, behind Gunicorn. JWT in HttpOnly cookies with CSRF protection, Argon2 password hashing, and login lockout.' },
         { id: 'db', label: 'PostgreSQL', tech: 'Database', text: 'Employee records, service requests and every review decision.' },
         { id: 'redis', label: 'Redis', tech: 'Cache', text: 'Caching and rate limits.' },
         { id: 's3', label: 'Garage', tech: 'S3 storage', text: 'Uploaded documents, stored through django-storages. Replaced MinIO after its open-source project was archived.' },
@@ -53,7 +53,7 @@ export const ui = {
       nodes: [
         { id: 'client', label: 'Browser', tech: 'React + Vite', text: 'Aplikasi satu halaman untuk pegawai dan admin, disajikan dari domain yang sama dengan API.' },
         { id: 'nginx', label: 'Nginx', tech: 'Reverse proxy', text: 'Menangani TLS, membatasi laju request, menyajikan frontend dan file statis, serta unduhan dokumen yang terlindungi.' },
-        { id: 'api', label: 'API', tech: 'Django REST Framework', text: 'Seluruh logika bisnis, di belakang Gunicorn. JWT di cookie HttpOnly dengan proteksi CSRF, hash password Argon2, penguncian login, dan 2FA wajib untuk admin.' },
+        { id: 'api', label: 'API', tech: 'Django REST Framework', text: 'Seluruh logika bisnis, di belakang Gunicorn. JWT di cookie HttpOnly dengan proteksi CSRF, hash password Argon2, dan penguncian login.' },
         { id: 'db', label: 'PostgreSQL', tech: 'Database', text: 'Data pegawai, pengajuan layanan, dan setiap keputusan pemeriksaan.' },
         { id: 'redis', label: 'Redis', tech: 'Cache', text: 'Cache dan pembatasan laju request.' },
         { id: 's3', label: 'Garage', tech: 'Penyimpanan S3', text: 'Dokumen unggahan, disimpan lewat django-storages. Menggantikan MinIO setelah proyek open-source-nya diarsipkan.' },
